@@ -1,0 +1,127 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ .contact-bg{
+  background: url(https://t4.ftcdn.net/jpg/03/37/96/33/360_F_337963325_EJuPjWslX3vAFxJ59L3y1cm6IsSfo07s.jpg)center/cover;
+  
+  height: 100vh;
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+ }
+ .contact-bg h1{
+    color: #fff;
+    font-size:44px;
+       font-weight: 600;
+        line-height: 1.3em;
+       
+font-family: "Geist", Arial, sans-serif;
+      
+}
+
+.contact-section {
+  padding: 60px 0;
+  background: #f4f7fb;
+  font-family: system-ui, sans-serif;
+}
+
+.contact-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+}
+
+/* LEFT PANEL */
+.contact-info {
+  flex: 1;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  /* border: 2px solid red; */
+ 
+}
+
+.info-title {
+  background: #1f2f5c;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.info-box {
+  width: 50%;
+  padding: 30px 20px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+
+.info-icon {
+  font-size: 28px;
+  color: #1f2f5c;
+  margin-bottom: 10px;
+}
+
+.info-box h4 {
+  margin-bottom: 6px;
+  color: #1f2f5c;
+}
+
+/* RIGHT FORM */
+.contact-form {
+  flex: 1;
+  background: #e5e5e5;
+  border-radius: 6px;
+  padding: 25px;
+}
+
+.form-title {
+  background: #1f2f5c;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  margin: -25px -25px 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  margin-bottom: 12px;
+}
+
+.captcha-text {
+  font-size: 13px;
+  color: #555;
+  margin: 8px 0 14px;
+}
+
+button {
+  background: #1f2f5c;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,272 @@
+/* ================= GLOBAL FIX ================= */
+
+body {
+  margin: 0;
+  padding: 0;
+   box-sizing: border-box;
+}
+
+/* ================= ABOUT HERO ================= */
+
+.about-hero-section {
+  background: #ffffff;
+font-family: "Geist", Arial, sans-serif;
+  
+  background: url(../src/assets/aboutbg4.png)center/cover;
+  /* background: url(../src/assets/bbb.jpg)center/cover; */
+  /* background: url(https://img.freepik.com/free-vector/gradient-futuristic-background-with-spheres_23-2149110136.jpg?semt=ais_hybrid&w=740&q=80)center/cover ; */
+  /* background: url(https://png.pngtree.com/thumb_back/fh260/background/20240104/pngtree-vectorized-linkedin-banner-with-seamless-gradient-texture-technology-image_13913254.png)center/cover; */
+
+  height: 100vh;
+}
+
+.about-hero-container {
+  max-width: 1400px;
+  align-items: center;
+  padding-top: 180px;
+  margin: auto;
+  /* position: relative; */
+  overflow-x: hidden; 
+  display: flex;
+  justify-content: center;
+}
+
+/* IMAGE CONTAINER */
+/* .about-hero-image {
+  width: 100%;
+  max-width: 1400px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.about-hero-image img {
+  width: 80%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 24px;
+  position: relative;
+  right: -130px;
+} */
+
+/* FLOATING CARD */
+.about-hero-card {
+  /* position: relative; */
+  /* right: -500px; */
+  /* top: -40px; */
+   margin-top: 50px;
+
+  /* background: #ffffff; */
+  padding: 24px 36px;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  /* border: 2px solid red; */
+}
+
+.about-hero-card h1 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #fff;
+font-family: "Geist", Arial, sans-serif;
+
+}
+.about-hero-card p {
+  position: relative;
+  right: -25px;
+}
+
+.breadcrumb {
+  font-size: 15px;
+  color: #f1f2f5;
+font-family: "Geist", Arial, sans-serif;
+  
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+}
+
+/* ================= WHO WE ARE ================= */
+
+.who-section {
+  background: #ffffff;
+  font-family: "Inter", system-ui, sans-serif;
+  padding-top: 50px ;
+  padding-bottom: 40px;
+}
+
+.who-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 80px;
+  overflow-x: hidden; /* ✅ safety */
+}
+
+/* LEFT */
+.who-left {
+  position: relative;
+  right: -60px;
+  top: -40px;
+}
+
+.who-left h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: #111;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.who-left p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #444;
+  max-width: 520px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* RIGHT IMAGE */
+.who-right img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* STATS BAR */
+.who-stats {
+  max-width: 900px;
+  position: relative;
+  /* top: -40px; */
+  right: -70px;
+
+  background: #061C3F;
+  border-radius: 22px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 20px 50px;
+  gap: 24px;
+}
+
+.stat {
+  text-align: center;
+  color: #ffffff;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.stat h3 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 6px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.stat span {
+  font-size: 14px;
+  opacity: 0.9;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ================= MISSION & VISION ================= */
+
+.mv-section {
+  background: #ffffff;
+  padding: 50px 0;
+ 
+font-family: "Geist", Arial, sans-serif;
+  
+    background: url(../src/assets/vision.jpeg)center/cover;
+    
+
+}
+
+.mv-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 72px;
+  align-items: flex-start;
+  /* overflow-x: hidden;  */
+}
+
+/* LEFT IMAGE */
+.mv-image img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+/* RIGHT CONTENT */
+.mv-content {
+  display: flex;
+  flex-direction: column;
+  padding-top: 8px;
+}
+
+/* BLOCK */
+.mv-block {
+  position: relative;
+  max-width: 520px;
+}
+
+/* ICON — FIXED CENTERING */
+.mv-icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 50px;
+  height: 48px;
+  border-radius: 50px;
+  background-color: rgb(181, 233, 241);
+
+  display: flex;              
+  align-items: center;        
+  justify-content: center;    
+
+  font-size: 26px;
+  color: #9a9a9a;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* HEADING */
+.mv-block h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.12;
+  margin-bottom: 18px;
+  color: #fff;;
+  max-width: 420px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* PARAGRAPH */
+.mv-block p {
+  font-size: 16px;
+  line-height: 1.75;
+  color:white;
+  max-width: 500px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* DIVIDER */
+.mv-divider {
+  width: 100%;
+  height: 1px;
+  background: #e6e6e6;
+  margin: 8px 0;
+}

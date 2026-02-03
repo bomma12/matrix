@@ -1,0 +1,1583 @@
+@import "tailwindcss";
+/* 
+:root {
+  --font-sans: "Geist", Arial, "Apple Color Emoji",
+               "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+} */
+/* :root {
+  --font-sans: "Geist";
+  --font-sans-fallback: Arial;
+} */
+
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+
+/* ===== TOP NAVBAR ===== */
+.top-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #000;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== LEFT SIDE ===== */
+.top-left {
+  display: flex;
+  gap: 24px;
+}
+
+/* ===== LINKS ===== */
+.top-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: bold;
+     
+
+}
+
+.top-link:hover {
+  color: #60a5fa; /* blue-400 */
+}
+
+/* ===== BUTTON ===== */
+.top-btn {
+  /* background: #2563eb;  */
+  /* background: #FDA503; */
+  background: linear-gradient(135deg, #cb5a5a, #f7aa26);
+
+
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+     
+
+}
+
+
+.top-btn:hover {
+  background: #1e40af;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .top-bar {
+    justify-content: center;
+  }
+
+  .top-btn {
+    display: none;
+  }
+}
+
+
+
+/* ======================Navbar2================================ */
+
+/* ===== NAV WRAPPER ===== */
+.main-navbar-wrapper {
+  position: fixed;
+  top: 66px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+
+ }
+
+
+.main-navbar {
+  background: transparent;
+  width: 94%;
+  max-width: 1400px;
+  padding: 10px 30px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+
+  
+
+}
+.main-navbar.scrolled {
+
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+
+.main-navbar.scrolled .nav-menu li a {
+  color: #000000;
+  background: #ffffff;
+
+}
+.main-navbar.scrolled .nav-link {
+   color: #000000; 
+}
+
+
+/* ===== LOGO ===== */
+.nav-logo img {
+  height: 50px;
+  object-fit: contain;
+  position: relative;
+  left: -55px;
+}
+
+/* ===== MENU ===== */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 74px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  /* letter-spacing: 0.06em; */
+  /* color: #004a8f; */
+  color: white;
+  /* text-transform: uppercase; */
+  transition: color 0.3s ease;
+  font-family: "Geist", Arial, sans-serif;
+ 
+
+}
+.nav-link{
+   display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  /* letter-spacing: 0.06em; */
+  /* color: #004a8f; */
+  color: white;
+  /* text-transform: uppercase; */
+  transition: color 0.3s ease;
+      font-family: "Geist", Arial, sans-serif;
+
+
+}
+
+
+
+.nav-menu li a:hover {
+  color: #007bff;
+}
+
+
+
+
+/* ===== DROPDOWN ===== */
+
+.has-dropdown {
+  position: relative;
+}
+
+/* Invisible hover bridge (important UX fix) */
+.has-dropdown::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 14px;
+}
+
+/* Dropdown hidden by default */
+.dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  background: #111111;
+
+  border-radius: 10px;
+  min-width: 200px;
+  padding: 8px 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  color: white;
+  
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Show dropdown on hover */
+.has-dropdown:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Dropdown links */
+.dropdown a {
+  display: block;
+  padding: 10px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.dropdown a:hover {
+  background: rgba(255, 255, 255, 0.12);
+ 
+}
+
+/* Chevron animation */
+.has-dropdown svg {
+  transition: transform 0.3s ease;
+}
+
+.has-dropdown:hover svg {
+  transform: rotate(180deg);
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .nav-menu {
+    gap: 22px;
+  }
+
+  .nav-menu li a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-menu {
+    display: none;
+  }
+}
+
+
+
+/* ========Hero session====================================== */
+
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+
+  height: 100vh;
+  width: 100%;
+  /* background: url("https://www.rishabhsoft.com/wp-content/uploads/2021/03/Blog-Banner-Enterprise-Digital-Transformation.jpg?utm_source=chatgpt.com") center/cover no-repeat; */
+  background: url(../src/assets/home2.png)center/cover ;
+
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  
+}
+
+/* Dark overlay */
+/* .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 18, 40, 0.92) 0%,
+    rgba(6, 18, 40, 0.75) 45%,
+    rgba(6, 18, 40, 0.3) 100%
+  );
+  z-index: 1;
+} */
+
+/* Container */
+.hero-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px 70px ;
+  display: grid;
+  grid-template-columns: 60% 40%;
+  align-items: center;
+  /* border: 2px solid red; */
+  bottom: -120px;
+}
+
+/* ===== LEFT CONTENT ===== */
+.hero-content {
+  color: #ffffff;
+  width: 1000px;
+}
+
+
+
+
+.hero-eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 14px;
+  display: inline-block;
+   
+     font-family: "Geist", Arial, sans-serif;
+
+        
+    
+}
+
+
+
+.hero-title {
+ font-family: "Geist";
+
+        /* font-family: var(--font-sans); */
+  letter-spacing: -0.02em;
+  /* font-size: 44px; */
+  font-weight: 600;
+  /* line-height: 1.25; */
+  margin-bottom: 14px;
+  /* font-size: 3vw; */
+    line-height: 100%;
+    font-size: clamp(0px, 3.75vw, 48px);
+    /* font-family: var(--font-sans, var(--font-sans-fallback)), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; */
+   
+    
+}
+
+
+.hero-description {
+  /* font-size: 16px; */
+  /* line-height: 1.65; */
+  /* opacity: 0.9; */
+  margin-bottom: 14px;
+  font-size:16px;
+    line-height: 24px;
+    font-weight: 400;
+    font-family: "Geist", Arial, sans-serif;
+
+        
+}
+
+.btn1 {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  height: 42px;
+  min-width: 260px;
+  font-size: 15px;
+  font-weight: 600;
+  /* border-radius: 6px; */
+  transition: all 0.3s ease;
+ font-family: "Geist", Arial, sans-serif;
+
+
+  /* margin: auto 0 24px; */
+  /* background: #2f2f2f; */
+  /* color: #ffffff; */
+  border: none;
+  /* padding: 3px 5px; */
+  /* font-size: 14px; */
+  /* font-weight: 600; */
+  cursor: pointer;
+  transition: background 0.3s ease;
+
+}
+.hero-btn1 {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.hero-btn2 {
+  background: #2563eb;
+  color: #ffffff;
+}
+.hero-btn2:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+.hero-btn1:hover {
+  background: #f1f5f9;
+}
+
+.hero-btn2:hover {
+  background: #0f4ed8;
+  transform: translateY(-2px);
+}
+
+/* ===== RIGHT VISUAL ===== */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.chart-card {
+  width: 340px;
+  height: 240px;
+  background: rgba(0, 120, 255, 0.08);
+  border: 1px solid rgba(0, 200, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 0 40px rgba(0, 180, 255, 0.3);
+}
+
+.chart-title {
+  color: #ffffff;
+  font-size: 14px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    padding: 0 40px;
+  }
+
+  .hero-visual {
+    justify-content: flex-start;
+  }
+
+  .hero-title {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: auto;
+    padding: 120px 0;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+}
+
+
+
+
+/* ===============================About Us===================== */
+
+
+
+.about-section {
+  /* padding: 100px 10px; */
+  padding-top: 100px;
+/* padding-bottom: 40px; */
+padding-left: 10px;
+padding-right: 10px;
+  background: #f3f6fb;
+ 
+}
+
+
+/* GRID */
+.about-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+/* ================= COLUMN 1 ================= */
+.about-col-image {
+  height: 600px;
+  position: relative;
+  top: -30px;
+}
+
+.about-col-image img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  /* border-radius: 16px; */
+}
+
+/* ================= COLUMN 2 ================= */
+.about-col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* EYEBROW */
+.about-eyebrow {
+ 
+  font-weight: 500;
+
+     font-size: 15px;
+  letter-spacing: 0.3px;
+  line-height: 1.65;
+  opacity: 0.8;
+  color:rgb(63, 61, 61);
+  position: relative;
+  top: -36px;
+  left: -21px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+
+/* TITLE */
+.about-title {
+  color: #020617;
+  white-space: nowrap;
+   /* font-family: var(--font-sans, var(--font-sans-fallback)), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; */
+   width: 650px;
+   font-family: "Geist", Arial, sans-serif;
+
+    /* letter-spacing: -0.06vw; */
+   font-size: 37px;
+    line-height: 1.15;
+    font-weight: 700;
+    position: relative;
+    top: -55px;
+    left: -22px;
+  
+        
+}
+
+
+/* IMAGE + TEXT ROW */
+.about-media-row {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* SMALL IMAGE */
+.about-small-image {
+  width: 250px;
+  height: 320px;
+  flex-shrink: 0;
+  position: relative;
+  top: -34px;
+  left: -20px;
+}
+
+.about-small-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border-radius: 16px; */
+}
+
+/* TEXT */
+.about-text {
+  color:#000;
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.7;
+  width: 550px;
+  
+    font-family: "Geist", Arial, sans-serif;
+
+  position: relative;
+  /* bottom: 50px; */
+  top: -92px;
+ 
+
+
+  
+}
+
+/* BUTTON */
+.about-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: #020617;
+  color: #fff;
+  border: none;
+  /* border-radius: 999px; */
+  padding: 7px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+  position: relative;
+  right: -285px;
+  top: -153px;
+  
+      font-family: "Gotham", sans-serif;
+  
+}
+
+.about-btn .arrow {
+  width: 34px;
+  height: 34px;
+  background: #2563eb;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.about-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .about-title {
+    white-space: normal;
+  }
+
+  .about-media-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-wrapper {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+}
+
+
+/* ========================================choose us=========================================== */
+
+/* ===== SECTION ===== */
+.why-section {
+  background: #ffffff;
+  /* background-color: antiquewhite; */
+  padding: 120px 0;
+ font-family: "Geist", Arial, sans-serif;
+
+   background:url(./assets/bg-choose.png)center/cover no-repeat;
+  
+  
+}
+
+/* ===== CONTAINER ===== */
+.why-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+ 
+
+}
+
+/* ===== HEADER ===== */
+.why-header {
+  
+  text-align: center;
+  margin-top: -80px;
+}
+
+.why-title {
+ 
+  /* color: #5C677D; */
+  color: #353232;
+  font-weight: 600;
+  text-transform: uppercase;
+     font-size: 15px;
+  letter-spacing: 0.3px;
+  line-height: 1.65;
+  opacity: 0.8;
+  font-family: "Geist", Arial, sans-serif;
+
+  
+}
+
+.why-description {
+  /* font-size: 18px; */
+  /* line-height: 1.7; */
+  color: #475569;
+  /* color:#001845; */
+  font-size: 17px;
+  opacity: 0.9;
+  line-height: 1.3;
+  font-family: "Geist", Arial, sans-serif;
+
+  font-weight: 500px;
+
+
+  
+}
+
+/* ===== GRID ===== */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  position: relative;
+  bottom: -30px;
+  right: -68px;
+  width:1080px;
+ 
+
+}
+
+/* ===== CARD ===== */
+.why-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 38px 36px;
+  text-align: center;
+  box-shadow:
+    0 10px 30px rgba(2, 6, 23, 0.08);
+    height: 260px;
+  /* border: 2px solid red; */
+}
+.why-card2:hover{
+  background: url(./assets/card2.png)center/cover no-repeat;
+ 
+}
+.why-card1:hover{
+  background: url(./assets/card1.png)center/cover no-repeat;
+ 
+}
+.why-card3:hover{
+  background: url(https://media.istockphoto.com/id/514657035/photo/symbol-of-scales.jpg?s=612x612&w=0&k=20&c=ENsQhQUcHlyBMWMsxNUNEn1WZKAZ5BPU7PBI1CmCHag=)center/cover no-repeat;
+ 
+}
+.why-card:hover h3,
+.why-card:hover div,
+.why-card:hover p{
+    color: #ffffff;
+}
+.service-card:hover::before {
+  transform: translateX(0); 
+  opacity: 1;
+}
+
+.service-card:hover::after {
+  opacity: 1;
+}
+
+
+/* ===== ICON ===== */
+.why-icon {
+
+  position: relative;
+  justify-items: center;  
+  top: -27px;
+}
+
+
+
+/* ===== CARD TITLE ===== */
+.why-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 14px;
+ font-family: "Geist", Arial, sans-serif;
+
+  margin-top: -12px;
+}
+
+/* ===== CARD TEXT ===== */
+.why-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #475569;
+  font-family: "Geist", Arial, sans-serif;
+
+ 
+ 
+  
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .why-header {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-title {
+    font-size: 36px;
+  }
+}
+
+
+
+/* ============================Services===================================== */
+
+/* ===== SECTION ===== */
+/* ================= SECTION ================= */
+.consulting-section {
+  padding: 60px 0;
+ 
+  background-image: url("../src/assets/ser-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  overflow: hidden;
+}
+
+/* ================= CONTAINER ================= */
+.consulting-container {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1.45fr;
+  gap: 72px;
+  
+  align-items: center;
+}
+
+/* ================= LEFT CONTENT ================= */
+.consulting-left {
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-left: 40px;
+  position: relative;
+  top: -37px;
+  right: -40px;
+  
+}
+
+/* Eyebrow */
+.brand-logo {
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+     font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* Heading */
+.consulting-title {
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 700;
+  max-width: 500px;
+font-family: "Geist", Arial, sans-serif;
+ letter-spacing: -0.02em;
+     
+
+     
+}
+
+/* ================= ACCORDION ================= */
+.services-accordion {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 620px;
+}
+
+/* Accordion Card */
+.accordion-item {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 20px 24px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.25s ease;
+  backdrop-filter: blur(6px);
+}
+
+.accordion-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.accordion-item.active {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+/* Accordion Header */
+.accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordion-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Icon */
+.accordion-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(59, 130, 246, 0.18);
+  color: #60a5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* Title */
+.accordion-header h4 {
+  font-size: 16px;
+  font-weight: 545;
+  color: #ffffff;
+  margin: 0;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* Arrow */
+.accordion-arrow {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  transition: transform 0.25s ease;
+}
+
+.accordion-item.active .accordion-arrow {
+  transform: rotate(180deg);
+}
+
+/* Content */
+.accordion-content {
+  margin-top: 14px;
+  font-size: 1.13vw;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 540px;
+font-family: "Geist", Arial, sans-serif;
+  
+ 
+}
+
+/* ================= RIGHT VISUAL ================= */
+.visual-stack {
+  position: relative;
+  width: 520px;
+  height: 420px;
+  transition: transform 0.2s ease;
+  /* border: 2px solid red; */
+  right: -50px;
+}
+
+.visual-stack:hover {
+  transform: scale(1.05);
+}
+
+/* Card Base */
+.visual-card {
+  position: absolute;
+  width: 250px;
+  height: 290px;
+  border-radius: 18px;
+  overflow: hidden;
+  /* border: 2px solid red; */
+}
+
+.visual-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Top Card */
+.card-top {
+  top: 0;
+  left: 50px;
+  z-index: 1;
+}
+
+.card-top img {
+  object-position: left center;
+}
+
+/* Bottom Card */
+.card-bottom {
+  bottom: -30px;
+  right: 0;
+  z-index: 1;
+}
+
+.card-bottom img {
+  object-position: right center;
+}
+
+/* Dotted UI */
+.dotted-ui {
+  position: absolute;
+  bottom: -48px;
+  left: 160px;
+  width: 240px;
+  height: 340px;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.25) 1px,
+    transparent 1px
+  );
+  background-size: 14px 14px;
+  z-index: 0;
+}
+
+
+
+/* ===============================AdvisoryServices========================================= */
+
+/* ===== SECTION ===== */
+.advisory-section {
+  padding: 30px 0;
+  /* background: #ffffff; */
+  /* background-color: #f2f6fb; */
+  /* background-color: #f7f7f5; */
+  /* background-color: #fafafa; */
+  background-color: #f4f3ef;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ===== CONTAINER ===== */
+.advisory-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* ===== HEADING ===== */
+.advisory-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 16px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+
+.advisory-description {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ===== GRID ===== */
+.card-row {
+  display: grid;
+  grid-template-columns: repeat(2, 400px);
+  gap: 12px;
+  justify-content: center;
+ 
+}
+
+/* ===== CARD ===== */
+.service-cards {
+  width: 400px;
+  background: #ffffff;
+  /* border-radius: 8px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  /* border: 1px solid #e5e7eb; */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 280px;
+   /* border: 2px solid red; */
+    transform: translateY(-6px);
+   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12); 
+}
+.service-cards:hover { 
+  /* transform: translateY(-6px); */
+   /* box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);  */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  }
+
+/* ===== IMAGE ===== */
+.card-image {
+  width: 100%;
+  height: 170px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== TITLE ===== */
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 8px 1px;
+  width: 300px;
+font-family: "Geist", Arial, sans-serif;
+  /* border: 2px solid red; */
+}
+
+/* ===== BUTTON ===== */
+.read-more {
+  margin: auto 0 24px;
+  background: #2f2f2f;
+  color: #ffffff;
+  border: none;
+  padding: 7px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.read-more:hover {
+  background: #000000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .service-cards {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+  }
+}
+
+
+
+
+/* =============================consultation=========================== */
+
+
+.consultation-section {
+  background: url("./assets/background.png") no-repeat right center;
+  background-size: cover;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+/* ================= WRAPPER ================= */
+.consultation-wrapper {
+  width: 100%;
+  max-width: 1240px;               
+  margin: auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 38px;                       
+  align-items: flex-start;
+
+}
+
+/* ================= LEFT CONTENT ================= */
+.consultation-left {
+  padding-top: 40px;                /* ⬅ reduced top heaviness */
+   position: relative;
+   right: -25px;
+}
+
+.consultation-left h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1e2f57;
+  margin-bottom: 12px;
+font-family: "Geist", Arial, sans-serif;
+ 
+
+}
+
+.consultation-left p {
+  font-size: 15.5px;                
+  line-height: 1.6;
+  max-width: 520px;
+  color: #475569;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ================= IMAGE ================= */
+.image-card {
+  max-width: 520px;
+  margin-top: 24px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.1); /* ⬅ reduced dominance */
+}
+
+.image-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* ================= FORM ================= */
+.consultation-form {
+  position: relative;
+  margin-top: 20px;
+  background: #ffffff;
+  padding: 22px 22px 26px;
+  border-radius: 20px;
+
+  width: 400px;                     
+  border: 1px solid #e1e8ff;       
+  box-shadow:
+    0 20px 45px rgba(30, 64, 175, 0.12); /* ⬅ softer shadow */
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= FORM LABEL (NOT CTA) ================= */
+.form-pill {
+  position: absolute;
+  top: -18px;
+  left: 28px;
+  background: #1e3a8a;
+  color: #ffffff;
+  padding: 8px 22px;
+  border-radius: 22px;
+  font-weight: 600;
+  font-size: 14px;
+  pointer-events: none;           
+font-family: "Geist", Arial, sans-serif;
+  
+
+}
+
+/* ================= FORM TEXT ================= */
+.form-desc {
+  margin-top: 26px;
+  margin-bottom: 14px;
+  color: #0f172a;
+  font-size: 15px;
+  line-height: 1.1;
+font-family: "Geist", Arial, sans-serif;
+  
+  
+  
+ 
+}
+
+/* ================= INPUTS ================= */
+.consultation-form form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.consultation-form input,
+.consultation-form textarea {
+  width: 100%;
+  padding: 11px 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #dbe1f1;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.consultation-form textarea {
+  height: 110px;                   
+  resize: none;
+}
+
+.consultation-form input:focus,
+.consultation-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ================= PLACEHOLDERS ================= */
+.consultation-form input::placeholder{
+font-family: "Geist", Arial, sans-serif;
+  
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+.consultation-form textarea::placeholder{
+font-family: "Geist", Arial, sans-serif;
+   
+  font-size: 0.9rem;
+  color: #94a3b8;
+
+}
+
+/* ================= TRUST NOTE ================= */
+.form-trust {
+  font-size: 12.5px;
+  color: #64748b;
+  margin-top: 6px;
+  text-align: center;
+}
+
+/* ================= BUTTON ================= */
+.consultation-form button {
+  margin-top: auto;
+  width: 160px;
+  height: 44px;
+  border: none;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.consultation-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+.consultation-form button:active {
+  transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .consultation-wrapper {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .consultation-form {
+    width: 100%;
+  }
+
+  .image-card img {
+    height: 210px;
+  }
+}
+
+
+
+
+/* ================================Footer============================= */
+
+ 
+.footer-main {
+  background: #1F2933;
+  color: #ffffff;
+font-family: "Geist", Arial, sans-serif;
+   
+    
+}
+
+/* ================= FOOTER TOP ================= */
+.footer-top {
+  max-width: 1320px;
+  margin: auto;
+  padding: 5px 20px 0px; /* ⬅ Reduced height */
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.6fr 1.2fr;
+  gap: 36px; 
+}
+
+/* ================= BRAND ================= */
+.footer-brand img {
+  max-width: 150px;
+  margin-bottom: 14px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d5dcf4;
+  max-width: 300px;
+font-family: "Geist", Arial, sans-serif;
+ 
+}
+
+/* ================= FOOTER COLUMNS ================= */
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #e5e7eb;
+font-family: "Geist", Arial, sans-serif;
+  
+ 
+}
+
+.footer-col ul li a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  text-decoration: underline;
+}
+
+/* ================= SERVICES COLUMN ================= */
+.footer-col.services ul li {
+  line-height: 1.5;
+}
+
+/* ================= CONTACT ================= */
+.footer-col.contact p {
+  font-size: 14px;
+  line-height: 1.45;
+  margin-bottom: 12px;
+font-family: "Geist", Arial, sans-serif;
+  
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 10px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ================= FOLLOW ================= */
+.follow {
+  margin-top: 18px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+.footer-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.footer-socials a {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+font-family: "Geist", Arial, sans-serif;
+ 
+}
+
+.footer-socials a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ================= FOOTER BOTTOM ================= */
+.footer-bottom {
+  background: #24316b;
+  padding: 10px 20px; /* ⬅ Reduced height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+font-family: "Geist", Arial, sans-serif;
+  
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
+

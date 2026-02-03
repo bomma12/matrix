@@ -1,0 +1,452 @@
+*{
+    margin: 0;
+    padding: 0;
+      box-sizing: border-box;
+}
+
+
+.consulting {
+  /* background: url("../src/services/consulting.png") center center / cover no-repeat; */
+  /* background: url(https://www.birlasoft.com/themes/custom/birlasoft/images/slide-5.webp)center/cover; */
+  /* background: url(https://apexaiindia.com/wp-content/uploads/2022/10/via-consulting_website_gorsel_770x480_teknoloji-770x430-1.png) center center / cover no-repeat; */
+  background: url(https://cognizant.scene7.com/is/image/cognizant/hp-banner-ai-lab-desktop)center/cover;
+  height: 100vh;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Optional dark overlay for text readability */
+.consulting::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.consulting h1{
+    color: #fff;
+    font-size:44px;
+       font-weight: 600 !important;
+        line-height: 1.3em;
+       
+font-family: "Geist", Arial, sans-serif;
+      
+}
+
+/* =========================================ServiceCards================================================= */
+
+
+/* ================= SERVICES SECTION ================= */
+
+.services-section {
+  padding: 80px 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  /* background-color: #1e1e1e;  */
+   background: radial-gradient(
+    circle at top,
+    #1c212d 0%,
+    #121621 45%,
+    #0b0f19 100%
+  );
+}
+.services-section1 {
+  padding: 80px 0;
+font-family: "Geist", Arial, sans-serif;
+
+   background: white;
+}
+
+/* ================= CONTAINER ================= */
+
+.services-container {
+  max-width: 1050px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+ 
+ 
+}
+
+/* ================= CARD ================= */
+
+.service-card {
+  width: 390px;
+  padding: 0;
+  background: transparent;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   
+  text-align: left;        
+}
+
+
+/* ================= IMAGE ================= */
+
+.service-card img {
+  width: 300px;
+  height: 200px;
+  /* object-fit: cover; */
+  align-self: center;        
+}
+.service-card1 img {
+  width: 300px;
+  height: 200px;
+  /* object-fit: cover; */
+  align-self: center;        
+}
+
+/* ================= TITLE ================= */
+
+.service-card h3 {
+  width: 100%;
+  margin-top: 26px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.1;
+  text-align: center;        
+  /* position: relative; */
+font-family: "Geist", Arial, sans-serif;
+
+}
+.service-card1 h3{
+  color:black;
+}
+
+/* ================= DIVIDER ================= */
+
+.service-card h3::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 16px auto 0;
+font-family: "Geist", Arial, sans-serif;
+
+}
+.service-card1 h3::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 16px auto 0;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+/* ================= TEXT ================= */
+
+.service-card p {
+  width: 86%;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #929393;
+  position: relative;
+  right: -25px;
+  margin-bottom: 40px;
+font-family: "Geist", Arial, sans-serif;
+/* border: 2px solid red; */
+
+}
+.service-card1 p {
+ 
+  color: #3c3e3e;
+  
+}
+
+/* ================= CTA ================= */
+
+.service-card button {
+  margin-top: auto;              
+  align-self:center;        
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 46px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  position: relative;
+  left: -3px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+.service-card1 button {
+  margin-top: auto;              
+  align-self:center;        
+  background: rgb(53, 53, 53);
+  border: 2px solid rgba(7, 6, 6, 0.895);
+  padding: 10px 46px;
+  font-size: 14px;
+  font-weight: 600;
+  /* color: black; */
+  color: white;
+  cursor: pointer;
+  position: relative;
+  left: -3px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.service-card button:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.service-card1 button:hover {
+  background: white;
+  color: black;
+}
+
+
+
+/* ===========================================CloudSolutions====================================== */
+
+.cloud-solutions {
+  background: url("https://www.smartosc.com/wp-content/uploads/2024/01/cloud-solutions-01-e1704477474859.png")  center / cover no-repeat;
+  height: 100vh;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+/* .cloud-solutions::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+} */
+.solution-content h1{
+    color: #fff;
+    /* color: black; */
+    font-size:44px;
+       font-weight: 600 !important;
+        line-height: 1.3em;
+font-family: "Geist", Arial, sans-serif;
+      
+}
+
+
+/* ================================CloudServices=============================== */
+
+/* ===== SECTION ===== */
+.property-section {
+  padding: 40px 0; /* ↓ from 50px */
+  background: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ===== CONTAINER ===== */
+.property-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  align-items: center;
+  gap: 72px; /* ↓ from 90px */
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== BACKGROUND GRADIENT ===== */
+.property-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background: linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 160px, /* ↓ from 200px (20%) */
+    #f3f4ff 0%,
+    #f3f4ff 30%,
+    rgba(243, 244, 255, 0.7) 50%,
+    rgba(243, 244, 255, 0.3) 70%,
+    #ffffff 95%,
+    #ffffff 100%
+  );
+}
+
+/* Keep content above background */
+.property-image-wrapper,
+.property-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== IMAGE AREA ===== */
+.property-image-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Outer ring: 380 → 304 */
+.image-bg-ring {
+  width: 304px;
+  height: 304px;
+  background: #f3f4ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inner image: 300 → 240 */
+.image-bg-ring img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ===== CONTENT ===== */
+.property-content {
+  position: relative;
+  left: -70px; /* ↓ from -50px */
+  max-width: 720px;
+}
+
+.property-content h2 {
+  font-size: 28px; 
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 18px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.property-content p {
+  font-size: 15px; 
+  line-height: 1.65;
+  color: #666666;
+  margin-bottom: 24px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+
+/* BUTTON */
+/* .learn-more-btn {
+  background: #4b4cf0;
+  color: #ffffff;
+  border: none;
+  padding: 14px 34px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background: #3a3be0;
+  transform: translateY(-2px);
+} */
+
+
+/* ===== SECTION ===== */
+.property-section1 {
+  background: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  max-width: 1200px;
+  /* padding: 40px 0;  */
+}
+
+/* ===== CONTAINER ===== */
+.property-container1 {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  align-items: center;
+  gap: 72px; /* ↓ from 90px */
+  position: relative;
+  overflow: hidden;
+  right: -50px;
+  /* border: 2px solid red; */
+}
+
+/* ===== BACKGROUND GRADIENT ===== */
+.property-container1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background: linear-gradient(
+    to left,
+    transparent 0px,
+    transparent 152px, /* 190px → 152px (20% less) */
+    #f3f4ff 0%,
+    #f3f4ff 30%,
+    rgba(243, 244, 255, 0.7) 50%,
+    rgba(243, 244, 255, 0.3) 70%,
+    #ffffff 95%,
+    #ffffff 100%
+  );
+}
+
+/* Keep content above background */
+.property-image-wrapper1,
+.property-content1 {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== IMAGE AREA ===== */
+.property-image-wrapper1 {
+  display: flex;
+  justify-content: center;
+}
+
+/* Outer ring (380 → 304) */
+.image-bg-ring1 {
+  width: 304px;
+  height: 304px;
+  background: #f3f4ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inner image (300 → 240) */
+.image-bg-ring1 img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ===== CONTENT ===== */
+.property-content1 {
+  position: relative;
+  right: -72px; 
+  max-width: 720px;
+}
+
+.property-content1 h2 {
+  font-size: 28px; 
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 18px;
+font-family: "Geist", Arial, sans-serif;
+
+}
+
+.property-content1 p {
+  font-size: 15px; 
+  line-height: 1.65;
+  color: #666666;
+  margin-bottom: 24px;
+font-family: "Geist", Arial, sans-serif;
+
+}
