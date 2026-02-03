@@ -124,12 +124,4 @@ This frontend application is intended for:
 **Prashanth**
 Frontend Developer – React.js
 
----
 
-## 📄 License
-
-This project is for internal and demonstration purposes.
-
----
-
-✨ *Built with React.js to reflect trust, strategy, and professionalism.*
